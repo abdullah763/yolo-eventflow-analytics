@@ -1,0 +1,35 @@
+{
+  "scenario": "shuttle_passenger_arrival",
+  "source_video": "data/raw/bus_arrival.mp4",
+  "model": "yolov8n.pt",
+  "processed_every_n_frames": 1,
+  "video": {
+    "fps": 29.97002997002997,
+    "total_frames": 1371,
+    "width": 960,
+    "height": 540
+  },
+  "analytics": {
+    "total_bus_exits": 16,
+    "total_building_entries": 12,
+    "estimated_walk_away": 4,
+    "total_line_crossing_events": 28
+  },
+  "counting_lines": [
+    {
+      "name": "bus_exit_line",
+      "label": "Bus Exit Line",
+      "metric": "Bus Exits",
+      "count": 16,
+      "unique_tracks_counted": 16
+    },
+    {
+      "name": "building_entry_line",
+      "label": "Building Entry Line",
+      "metric": "Building Entries",
+      "count": 12,
+      "unique_tracks_counted": 12
+    }
+  ],
+  "events_saved": 28
+}

@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+*.pt
+models/
+
+data/raw/*.mp4
+outputs/videos/*.mp4
+outputs/frames/*
+assets/*.mp4
+
+# Allow selected README assets
+!assets/demo_eventflow.gif
+!assets/sample_screenshot.jpg
+!assets/systemworkflow.png

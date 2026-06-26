@@ -1,0 +1,33 @@
+model:
+  name: "yolov8n.pt"
+  confidence: 0.35
+  classes: [0]
+
+video:
+  source: "data/raw/bus_arrival.mp4"
+  resize_width: 960
+  resize_height: 540
+  process_every_n_frames: 1
+
+counting:
+  lines:
+    - name: "bus_exit_line"
+      label: "Bus Exit Line"
+      line_start: [410, 200]
+      line_end: [410, 455]
+      count_label: "Bus Exits"
+      event_label: "Bus Exit"
+      arrival_direction: "OUT"
+    - name: "building_entry_line"
+      label: "Building Entry Line"
+      line_start: [640, 230]
+      line_end: [640, 455]
+      count_label: "Building Entries"
+      event_label: "Building Entry"
+      arrival_direction: "OUT"
+
+outputs:
+  save_video: true
+  output_video: "outputs/videos/annotated_video.mp4"
+  events_csv: "outputs/reports/events.csv"
+  summary_json: "outputs/reports/summary.json"
